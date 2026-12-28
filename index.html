@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#d7edf9">
+  <title>Brain Storm 2027 • BCI Hackathon in Boston | Design concept</title>
+  <meta name="description" content="Join Precision Neuroscience in Boston on February 19–20, 2027 for a two-day student hackathon about brain–computer interfaces.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23c8e7fb'/%3E%3Cpath d='M23 3L8 23H19L16 37L33 15H22Z' fill='%230a1a25'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="event.js"></script>
+</head>
+<body>
+<a class="skip" href="#about">Skip to event details</a>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M7.5 3v4m9-4v4"/></symbol>
+  <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5.3-8 12-8 12S4 15.3 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="flake" viewBox="0 0 24 24">
+    <g id="arms"><path d="M12 1v22M8.7 3.8 12 6.6l3.3-2.8m-6.6 16.4 3.3-2.8 3.3 2.8"/></g>
+    <use href="#arms" transform="rotate(60 12 12)"/><use href="#arms" transform="rotate(120 12 12)"/>
+  </symbol>
+  <symbol id="burst" viewBox="0 0 24 24"><path d="M12 1v22M1 12h22M4.2 4.2l15.6 15.6m-15.6 0L19.8 4.2M7.8 1.8l8.4 20.4m-14.4-6 20.4-8.4M1.8 7.8l20.4 8.4m-14.4 6 8.4-20.4"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M3.5 12h17M12 3.5v17"/></symbol>
+  <symbol id="bulb" viewBox="0 0 24 24"><path d="M9 18c0-4-4-4.5-4-9a7 7 0 1 1 14 0c0 4.5-4 5-4 9ZM10 22h4"/></symbol>
+</svg>
+<header class="top">
+  <div class="navwrap">
+    <a class="precision" href="https://www.precisionneuro.io/" target="_blank" rel="noopener noreferrer" aria-label="Precision Neuroscience homepage (opens in new tab)"><img width="144" height="24" src="assets/precision.svg" alt="Precision"></a>
+    <nav id="nav" aria-label="Event">
+      <a href="#about">About</a><a href="#tracks">Tracks</a><a href="#schedule">Schedule</a><a href="#teams">Teams</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="button small dark" target="_blank" rel="noopener noreferrer" href="https://luma.com/dipuv6g8">Register</a>
+      <button class="menu" aria-expanded="false" aria-label="Menu" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main>
+  <section id="home" class="hero" aria-label="Brain Storm BCI Hackathon 2027">
+    <img class="landscape" src="assets/snow-day.png" alt="" fetchpriority="high">
+    <div class="snow" aria-hidden="true"></div>
+    <div class="hero-copy">
+      <h1><span class="mark"><img src="assets/brain-storm.png" alt="Brain Storm" width="2560" height="1241" fetchpriority="high"></span><span class="subtitle">BCI Hackathon 2027</span></h1>
+      <div class="details">
+        <span><svg aria-hidden="true"><use href="#calendar"/></svg>February 19–20, 2027</span>
+        <span><svg aria-hidden="true"><use href="#pin"/></svg>Boston, MA</span>
+      </div>
+      <div class="actions">
+        <a class="button dark" target="_blank" rel="noopener noreferrer" href="https://luma.com/dipuv6g8"><svg aria-hidden="true"><use href="#burst"/></svg>Register on Luma</a>
+        <a class="button light" href="#tracks">Explore tracks</a>
+      </div>
+    </div>
+    <button class="snow-switch" aria-label="Snowfall" aria-pressed="true" title="Toggle snowfall"><svg aria-hidden="true"><use href="#flake"/></svg><span>Snowfall</span><i></i></button>
+  </section>
+  <section class="wrap split about" id="about">
+    <div>
+      <h2>What is<br> Brain Storm?</h2>
+    </div>
+    <div>
+      <p class="lead">A two-day student hackathon in Boston, hosted by <strong>Precision Neuroscience.</strong></p>
+      <p>What could you build if a computer could listen to the brain? Spend a weekend working with Precision engineers and scientists on brain–computer interfaces (BCIs). Decode real neural signals or prototype a new way to use a computer.</p>
+      <p>New to BCI? You’re welcome here. Mentors from Precision, MIT, and Brown will be on hand to help, and winning teams take home cash prizes.</p>
+    </div>
+  </section>
+  <section class="wrap tracks" id="tracks">
+    <div class="section-line"><h2>Choose your track</h2><span class="crystal" aria-hidden="true"><svg><use href="#flake"/></svg></span></div>
+    <div class="track-grid">
+      <article>
+        <div class="diagram wave" aria-hidden="true">
+          <svg viewBox="0 0 560 180" id="signal" fill="none" stroke-linecap="round" stroke-linejoin="round"></svg>
+        </div>
+        <h3>Decoding</h3>
+        <p>Can you tell what someone heard from a recording of their brain activity? Train a model on neural responses to sound.</p>
+        <details><summary>Inside the challenge<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Explore the recordings, identify patterns that follow different sounds, and use those patterns to make predictions. Submit your model for scoring against a hidden test set.</p>
+          <strong>Try starting with</strong><p>How do the signals change in the first moments after a sound begins?</p>
+        </details>
+      </article>
+      <article>
+        <div class="diagram interface" aria-hidden="true">
+          <svg viewBox="0 0 560 180" fill="none" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+            <g stroke="#4387b0"><rect x="179" y="30" width="204" height="120" rx="12" fill="#f5fcff"/><path d="M179 54h204"/><circle cx="193" cy="42" r="1.6" fill="currentColor"/><circle cx="202" cy="42" r="1.6"/><circle cx="211" cy="42" r="1.6"/><path d="M198 76h66m-66 11h48m-48 11h54m-54 22h36" stroke-width="4" stroke="#a2cee6"/>
+            <rect x="285" y="70" width="80" height="62" rx="6" stroke="#1f75ad" fill="#cdeafe"/><circle cx="325" cy="101" r="16" stroke-dasharray="2 5"/><circle cx="325" cy="101" r="5" fill="#458cb9"/></g>
+            <path d="M35 131c110 0 76-67 150 10s90-41 140-40" stroke="#318ac0" stroke-dasharray="3 6"/>
+            <path class="pointer" d="M325 101l16 53 9-20 22-3z" stroke="#0e2b45" stroke-width="2.6" fill="white"/>
+          </svg>
+        </div>
+        <h3>UI/UX &amp; Assistive Technology</h3>
+        <p>How would you use a computer without a mouse or keyboard? Design an everyday interaction using simulated BCI input.</p>
+        <details><summary>Inside the challenge<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <p>Choose a moment in the life of someone who can send only a few commands. Prototype how it could work with software, hardware, or a mix of both.</p>
+          <strong>Try starting with</strong><p>How could someone write, edit, and send a message using only a single selection signal?</p>
+        </details>
+      </article>
+    </div>
+  </section>
+  <section id="schedule" class="schedule">
+    <div class="wrap split">
+      <div><h2>Schedule</h2><p>All times are Eastern. <br>Activities are subject to change.</p>
+      <button id="save" class="button light"><svg aria-hidden="true"><use href="#calendar"/></svg>Add to calendar</button></div>
+      <div>
+        <div class="days" role="tablist" aria-label="Hackathon day">
+          <button id="fri" role="tab" aria-selected="true" aria-controls="day1">Friday, Feb 19</button>
+          <button id="sat" role="tab" aria-selected="false" aria-controls="day2" tabindex="-1">Saturday, Feb 20</button>
+        </div>
+        <div role="tabpanel" id="day1" aria-labelledby="fri" tabindex="0">
+          <ol>
+            <li><time>9:00 AM</time><span>Check-in opens</span></li>
+            <li><span>Morning</span><span>Welcome &amp; team formation</span></li>
+            <li><span>Lunch</span><span>Lunch keynote</span></li>
+            <li><span>Afternoon</span><span>Hacking begins</span></li>
+            <li><span>Evening</span><span>Dinner &amp; networking</span></li>
+            <li><time>9:00 PM</time><span>On-site hacking ends</span></li>
+          </ol>
+        </div>
+        <div role="tabpanel" id="day2" aria-labelledby="sat" tabindex="0" hidden>
+          <ol>
+            <li><time>9:00 AM</time><span>Hacking resumes</span></li>
+            <li><span>Morning</span><span>Build and test your project</span></li>
+            <li><span>Midday</span><span>Lunch &amp; demo prep</span></li>
+            <li><span>Afternoon</span><span>Project submissions</span></li>
+            <li><span>Finals</span><span>Demos, judging &amp; awards</span></li>
+            <li><time>4:30 PM</time><span>Event wraps up</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="teams" class="wrap split teams">
+    <h2>Find your team</h2>
+    <div>
+      <p class="lead">Coming solo? So are other students.</p>
+      <p>Register individually. Once you’re confirmed, introduce yourself in the event Discord or meet teammates during Friday’s opening session. Teams can have up to four people.</p>
+      <div class="icebreaker">
+        <strong><svg aria-hidden="true"><use href="#bulb"/></svg>Break the ice</strong>
+        <p aria-live="polite" id="question">If you could control one thing with a single brain signal, what would it be?</p>
+        <button class="text-button" id="next">Try another question</button>
+      </div>
+    </div>
+  </section>
+  <section class="wrap split faq" id="faq">
+    <h2>FAQ</h2>
+    <div>
+      <details><summary>Who can register?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>University students can request a spot on <a target="_blank" rel="noopener noreferrer" href="https://luma.com/dipuv6g8">Luma</a>. Use the email address issued by your university. Personal email addresses won’t be accepted. Wait for confirmation before making travel plans.</p></details>
+      <details><summary>Do I need experience with BCIs?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>No. You can contribute through design, coding, signal processing, hardware, or your understanding of a problem people face. Mentors will be there to help you get started.</p></details>
+      <details><summary>Where in Boston is the event?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Confirmed participants will receive the venue address. Plan to attend in person on both Friday and Saturday. There’s no remote option.</p></details>
+      <details><summary>Can I sign up without a team?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Yes. Everyone registers individually. You can <a href="#teams">find teammates</a> in Discord before the event or at team formation on Friday morning.</p></details>
+      <details><summary>Can I stay overnight?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>There’s no overnight accommodation. The venue closes to participants at 9 PM Friday and reopens at 9 AM Saturday. You’re welcome to keep building off-site.</p></details>
+      <details><summary>What should I bring?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Bring a government-issued photo ID for check-in, plus your laptop and charger. Only confirmed guests can enter. Walk-ins and late registrations aren’t accepted.</p></details>
+      <details><summary>Will food be provided?<svg aria-hidden="true"><use href="#plus"/></svg></summary><p>Yes. Meals, snacks, and coffee are provided on both days.</p></details>
+    </div>
+  </section>
+</main>
+<footer class="closing">
+  <section class="end">
+    <div class="wrap">
+      <svg aria-hidden="true" class="end-snow"><use href="#flake"/></svg>
+      <h2>See you in Boston.</h2>
+      <p>February 19–20, 2027<span class="separator"> &nbsp;·&nbsp; </span><span class="email">Register with your university email.</span></p>
+      <a class="button dark" target="_blank" rel="noopener noreferrer" href="https://luma.com/dipuv6g8"><svg aria-hidden="true"><use href="#burst"/></svg>Register on Luma</a>
+    </div>
+  </section>
+  <div class="wrap footer-row">
+  <a class="precision" href="https://www.precisionneuro.io/" target="_blank" rel="noopener noreferrer"><img width="144" height="24" src="assets/precision.svg" alt="Precision"></a>
+  <span>Unofficial design concept &nbsp;·&nbsp; <a href="https://brainstormhackathon.com/" target="_blank" rel="noopener noreferrer">Official site</a></span>
+  <a href="#home">Back to top</a>
+</div></footer>
+</body>
+</html>
