@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <title>Brain Storm</title>
+  <rect width="48" height="48" rx="11" fill="#c8e7fb"/>
+  <g stroke="#091725" stroke-linejoin="round">
+    <path d="M21 25H33L27 32H33L18 44L22 35H15Z" fill="#091725" stroke-width="2"/>
+    <path d="M35.5 27H23C20 33 11 32 9.5 26C3 24 3.5 15 10 13C10 7.6 15.5 5.1 20 7.4C23.8 2.8 30.3 4 33 9C38 8.5 41 12 40 16C46 20 42 27 35.5 27Z" fill="#fff" stroke-width="4"/>
+  </g>
+</svg>
